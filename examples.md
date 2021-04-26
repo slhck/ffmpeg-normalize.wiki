@@ -2,6 +2,14 @@
 
 *Please add any useful examples here, with a short description of what they do.*
 
+Contents:
+
+- [File Input/Output](#file-inputoutput)
+- [Normalization](#normalization-options)
+- [Filters](#filters)
+
+----------------------
+
 ## File Input/Output
 
 ### Normalize multiple files
