@@ -113,9 +113,19 @@ This will return a valid JSON object:
 ]
 ```
 
+### Changing the loudness range
+
+By specifying a different loudness range target (`-lrt`), you can change the dynamics of the EBU R128 normalization. For more info about loudness range, see [this page](https://www.masteringthemix.com/pages/mixing-with-levels#LoudnessRange).
+
+The default is 7, but by setting a lower value, you can "squeeze" the signal more:
+
+```bash
+ffmpeg-normalize test/test.wav -lrt 1
+```
+
 ## Filters
 
-### Dynamic Normalization
+### Dynamic normalization
 
 You can use pre-filters to modify the audio signal before or after it is normalized, e.g. by using dynamic compression. This smooths out any volume differences in the signal.
 
