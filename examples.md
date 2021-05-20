@@ -151,7 +151,9 @@ ffmpeg-normalize test.wav -prf "anlmdn=s=0.001:p=0.01:m=15"
 
 You can combine this with dynamic audio compression, of course:
 
+```bash
 ffmpeg-normalize test.wav -prf "anlmdn=s=0.001:p=0.01:m=15,dynaudnorm=p=0.3:s=15"
+```
 
 ### High-pass filtering
 
