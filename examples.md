@@ -38,10 +38,16 @@ ffmpeg-normalize *.mkv -c:a aac -b:a 192k
 
 ### Use Windows loops for multiple files
 
-For Windows Powershell, the above would be written as a loop:
+For Windows CMD (Batch), the above would be written as a loop:
 
 ```bat
-for %%f in ("*.mkv") do ffmpeg-normalize "%%f" -c:a aac -b:a 192k
+for %i in (*.mkv) do ffmpeg-normalize "%i" -c:a aac -b:a 192k
+```
+
+With PowerShell:
+
+```powershell
+ls *.mkv | ForEach-Object { ffmpeg-normalize $_.FullName -c:a aac -b:a 192k }
 ```
 
 ### Create an MP3 file as output
